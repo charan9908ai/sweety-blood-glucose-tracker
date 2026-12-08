@@ -1,0 +1,61 @@
+# Dependencies
+**/node_modules/
+
+# Generated build and test output
+**/dist/
+**/build/
+**/coverage/
+
+# Local environment files; keep safe examples eligible
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+**/logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Temporary and editor-generated files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.orig
+*.rej
+*~
+.idea/workspace.xml
+.vscode/*.log
+
+# Local database exports and backups (schema.sql remains tracked)
+*.dump
+*.pgdump
+*.backup
+*.bak
+*.sql.gz
+*.sql.zip
+*.dump.sql
+*-dump.sql
+*_dump.sql
+*-backup.sql
+*_backup.sql
+backups/
+**/backups/
+dumps/
+**/dumps/
+database-dumps/
+**/database-dumps/
+
+# Private keys and local certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
