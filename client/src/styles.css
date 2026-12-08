@@ -80,14 +80,15 @@ select:focus-visible {
 }
 
 .brand .brand-mark {
-  margin-bottom: 24px;
+  margin: 0;
 }
 
 .brand-name {
-  color: #263a2e;
+  color: #28714b;
   font-size: 19px;
   font-weight: 750;
   letter-spacing: -0.035em;
+  white-space: nowrap;
 }
 
 .eyebrow {
@@ -120,14 +121,6 @@ h1 {
 
 .login-page .brand {
   margin-bottom: 28px;
-}
-
-.login-page .brand .brand-mark {
-  margin-bottom: 0;
-}
-
-.login-page .brand-name {
-  display: none;
 }
 
 .login-form {
@@ -267,7 +260,7 @@ footer {
 
 .brand--compact {
   justify-content: flex-start;
-  gap: 11px;
+  gap: 12px;
 }
 
 .brand--compact .brand-mark {
@@ -275,10 +268,6 @@ footer {
   height: 40px;
   margin: 0;
   border-radius: 13px;
-  font-size: 20px;
-}
-
-.brand--compact .brand-name {
   font-size: 20px;
 }
 
@@ -1043,7 +1032,14 @@ footer {
   }
 
   .topbar-inner {
+    flex-wrap: wrap;
+    gap: 8px;
     min-height: 66px;
+    padding: 10px 0;
+  }
+
+  .brand-name {
+    font-size: clamp(11px, 3.2vw, 18px);
   }
 
   .topbar-actions {
@@ -1114,6 +1110,10 @@ footer {
 }
 
 @media (max-width: 460px) {
+  .brand-name {
+    font-size: clamp(11px, 3.8vw, 17px);
+  }
+
   .summary-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 9px;
@@ -1174,5 +1174,12 @@ footer {
 
   .reading-dialog {
     padding: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand:not(.brand--compact) .brand-mark {
+    width: 44px;
+    height: 44px;
   }
 }

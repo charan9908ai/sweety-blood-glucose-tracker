@@ -4,7 +4,7 @@ function Brand({ compact = false }) {
       <span className="brand-mark" aria-hidden="true">
         S
       </span>
-      <span className="brand-name">Sweety</span>
+      <span className="brand-name">Sweety – Blood Glucose Tracker</span>
     </div>
   );
 }

@@ -1,4 +1,4 @@
-# Sweety — Blood Glucose Tracker
+# Sweety – Blood Glucose Tracker
 
 Sweety is a full-stack blood glucose tracking application built for the
 **Kenpath Junior Full Stack Developer technical assignment**. It provides
