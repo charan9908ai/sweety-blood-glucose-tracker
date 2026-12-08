@@ -323,5 +323,55 @@ bundle.
 
 ## Screenshots
 
-No screenshots or demo video are included yet. Add genuine assignment
-screenshots here when available; none are fabricated or linked.
+The screenshots below show synthetic demonstration data and are for
+illustrative purposes only.
+
+### User Authentication
+
+The login and registration screens with empty credential fields.
+
+![Login screen](screenshots/01-login.png)
+
+![Registration screen](screenshots/02-registration.png)
+
+### Glucose Dashboard
+
+The daily reading slots, add-reading action, and recent reading history.
+
+![Glucose dashboard](screenshots/03-dashboard.png)
+
+### Add and Edit Readings
+
+The form for entering a new glucose reading and the form for editing an
+existing reading.
+
+![Add reading form](screenshots/04-add-reading.png)
+
+![Edit reading form](screenshots/05-edit-reading.png)
+
+### Reading History
+
+Saved readings displayed with their dates, slots, values, and edit/delete
+actions.
+
+![Reading history](screenshots/06-reading-history.png)
+
+### Daily Report
+
+Daily highest, lowest, average, and total-reading statistics.
+
+![Daily report](screenshots/07-daily-report.png)
+
+### Month-to-Date Report
+
+Month-to-date statistics and readings for the current UTC month.
+
+![Month-to-date report](screenshots/08-month-to-date.png)
+
+### Previous-Month Report
+
+Previous-calendar-month statistics and reading history.
+
+![Previous-month report](screenshots/09-previous-month.png)
+
+No validation screenshot is included because one was not available.
